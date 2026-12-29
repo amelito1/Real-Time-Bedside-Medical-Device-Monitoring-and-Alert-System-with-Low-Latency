@@ -4,23 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="6e577af2-2ecd-4e4e-941f-6bc581264a2d" name="Changes" comment="create user folder">
-      <change afterPath="$PROJECT_DIR$/microservices/integration-engine-service/.gitattributes" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/microservices/integration-engine-service/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/microservices/integration-engine-service/.mvn/wrapper/maven-wrapper.properties" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/microservices/integration-engine-service/mvnw" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/microservices/integration-engine-service/mvnw.cmd" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/microservices/integration-engine-service/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gitattributes" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.mvn/wrapper/maven-wrapper.properties" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mvnw" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mvnw.cmd" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/it/distributed_system/integration_engine/IntegrationEngineApplication.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/application.properties" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/it/distributed_system/integration_engine/IntegrationEngineApplicationTests.java" beforeDir="false" />
-    </list>
+    <list default="true" id="6e577af2-2ecd-4e4e-941f-6bc581264a2d" name="Changes" comment="create user folder" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -29,21 +13,21 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "amelito1"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;amelito1&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/amelito1/Real-Time-Bedside-Medical-Device-Monitoring-and-Alert-System-with-Low-Latency.git",
-    "accountId": "dd5a9c13-cf3a-4f6e-bdbc-4147b53f66ad"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/amelito1/Real-Time-Bedside-Medical-Device-Monitoring-and-Alert-System-with-Low-Latency.git&quot;,
+    &quot;accountId&quot;: &quot;dd5a9c13-cf3a-4f6e-bdbc-4147b53f66ad&quot;
   }
-}]]></component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 5
-}]]></component>
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5
+}</component>
   <component name="ProjectId" id="3OAEWwBTERZsbyqXAFKnjix2tAa" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -56,6 +40,7 @@
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
     "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
     "kotlin-language-version-configured": "true"
   }
 }]]></component>
