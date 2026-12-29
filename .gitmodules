@@ -1,0 +1,3 @@
+[submodule "microservices/integration-sercice"]
+	path = microservices/integration-sercice
+	url = https://github.com/amelito1/Real-Time-Bedside-Medical-Device-Monitoring-and-Alert-System-with-Low-Latency.git
